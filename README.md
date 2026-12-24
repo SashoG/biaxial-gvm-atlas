@@ -49,7 +49,7 @@ the LBO and YCOB main sets do not state a range explicitly). Outside the atlas, 
 
 ## Installation
 
-Download the archived release from Zenodo, or clone the repository:
+Download the archived release from Zenodo ([doi:10.5281/zenodo.25612556](https://doi.org/10.5281/zenodo.25612556)), or clone the repository:
 
     git clone https://github.com/SashoG/biaxial-gvm-atlas.git
     cd biaxial-gvm-atlas
@@ -181,8 +181,9 @@ Reference data of the benchmarks (full citations in the docstring of each script
 
 ## Citation and licence
 
-Please cite the paper and, for the code and data, the Zenodo record of the release used (see `CITATION.cff`). The DOI of
-each release is given on its Zenodo record. Code: MIT (`LICENSE`). Data in `results/`:
+Please cite the paper and, for the code and data, the Zenodo record of the release used (see `CITATION.cff`). Version 1.0.0,
+used in the paper: [doi:10.5281/zenodo.25612556](https://doi.org/10.5281/zenodo.25612556). All versions:
+[doi:10.5281/zenodo.25612555](https://doi.org/10.5281/zenodo.25612555). Code: MIT (`LICENSE`). Data in `results/`:
 CC BY 4.0 (`LICENSE-DATA`).
 
 The code was written with the assistance of an AI tool (Claude, Anthropic). The results were checked with the

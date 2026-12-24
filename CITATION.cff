@@ -16,7 +16,13 @@ license: MIT
 # data in results/: CC-BY-4.0 (LICENSE-DATA)
 date-released: "2026-12-24"
 repository-code: "https://github.com/SashoG/biaxial-gvm-atlas"
-# doi: assigned by Zenodo when the GitHub release is published
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25612556
+    description: "Version 1.0.0 (archived release, used in the paper)"
+  - type: doi
+    value: 10.5281/zenodo.25612555
+    description: "All versions"
 authors:
   - family-names: Gaydardzhiev
     given-names: Alexander
