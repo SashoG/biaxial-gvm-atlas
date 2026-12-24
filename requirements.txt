@@ -1,0 +1,6 @@
+# Tested with Python 3.13.
+numpy>=2.0        # tested 2.5.3
+scipy>=1.13       # tested 1.18.1
+pandas>=2.2       # tested 3.0.5
+matplotlib>=3.9   # tested 3.11.2
+pytest>=8         # optional, for benchmarks/check_table2.py

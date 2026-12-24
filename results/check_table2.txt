@@ -1,0 +1,56 @@
+PASS  Kim 2021 EPM KTP phi=0: pump (nm)                          got   952.193  ref   952.190  tol 0.1  
+PASS  Kim 2021 EPM KTP phi=0: theta (deg)                        got    49.228  ref    49.200  tol 0.06  
+PASS  Kim 2021 EPM KTP phi=0: |d_eff| (pm/V)                     got     2.840  ref     2.800  tol 0.06  
+PASS  Kim 2021 EPM KTP phi=90: pump (nm)                         got   941.902  ref   941.900  tol 0.1  
+PASS  Kim 2021 EPM KTP phi=90: theta (deg)                       got    40.338  ref    40.300  tol 0.06  
+PASS  Kim 2021 EPM RTP (Guillien 2003) phi=0: pump (nm)          got   964.982  ref   964.980  tol 0.1  
+PASS  Kim 2021 EPM RTP (Guillien 2003) phi=0: theta (deg)        got    52.766  ref    52.800  tol 0.06  
+PASS  Kim 2021 EPM RTP (Guillien 2003) phi=0: |d_eff| (pm/V)     got     3.169  ref     3.170  tol 0.05  
+PASS  Kim 2021 EPM RTP (Guillien 2003) phi=90: pump (nm)         got   950.257  ref   950.300  tol 0.1  
+PASS  Kim 2021 EPM RTP (Guillien 2003) phi=90: theta (deg)       got    42.663  ref    42.700  tol 0.06  
+PASS  Kim 2021 EPM RTA phi=0: pump (nm)                          got  1035.270  ref  1035.270  tol 0.1  
+PASS  Kim 2021 EPM RTA phi=0: theta (deg)                        got    53.846  ref    53.900  tol 0.06  
+PASS  Kim 2021 EPM RTA phi=0: |d_eff| (pm/V)                     got     3.165  ref     3.170  tol 0.05  
+PASS  Kim 2021 EPM RTA phi=90: pump (nm)                         got  1023.403  ref  1023.400  tol 0.1  
+PASS  Kim 2021 EPM RTA phi=90: theta (deg)                       got    45.101  ref    45.100  tol 0.06  
+PASS  Kim 2021 EPM KTA phi=0: pump (nm)                          got  1051.395  ref  1051.400  tol 0.1  
+PASS  Kim 2021 EPM KTA phi=0: theta (deg)                        got    48.045  ref    48.100  tol 0.06  
+PASS  Kim 2021 EPM KTA phi=0: |d_eff| (pm/V)                     got     2.707  ref     2.710  tol 0.05  
+PASS  Kim 2021 EPM KTA phi=90: pump (nm)                         got  1032.025  ref  1032.000  tol 0.1  
+PASS  Kim 2021 EPM KTA phi=90: theta (deg)                       got    42.334  ref    42.300  tol 0.06  
+PASS  Kim 2021 EPM CTA (Feve 2000) phi=0: pump (nm)              got  1034.041  ref  1034.000  tol 0.1  
+PASS  Kim 2021 EPM CTA (Feve 2000) phi=0: theta (deg)            got    69.426  ref    69.400  tol 0.06  
+PASS  Kim 2021 EPM CTA (Feve 2000) phi=0: |d_eff| (pm/V)         got     3.183  ref     3.180  tol 0.05  
+PASS  Kim 2021 EPM CTA (Feve 2000) phi=90: pump (nm)             got  1026.090  ref  1026.100  tol 0.1  
+PASS  Kim 2021 EPM CTA (Feve 2000) phi=90: theta (deg)           got    47.298  ref    47.300  tol 0.06  
+PASS  Jin 2020 LBO xz GVM3: pump (nm)                            got   645.491  ref   647.000  tol 1.6  
+PASS  Jin 2020 LBO xz GVM3: theta (deg)                          got     5.154  ref     4.700  tol 0.5  
+PASS  Jin 2020 LBO yz GVM1: pump (nm)                            got   489.719  ref   491.000  tol 1.6  
+PASS  Jin 2020 LBO yz GVM1: theta (deg)                          got    31.923  ref    31.800  tol 0.5  
+PASS  Jin 2020 LBO xz idler 1550 nm: pump (nm)                   got   516.526  ref   515.000  tol 1.6  
+PASS  Jin 2020 LBO xz idler 1550 nm: theta (deg)                 got    22.338  ref    22.000  tol 0.5  
+PASS  Jin 2020 LBO xz idler 1310 nm: pump (nm)                   got   515.599  ref   516.000  tol 1.6  
+PASS  Jin 2020 LBO xz idler 1310 nm: theta (deg)                 got    16.332  ref    16.000  tol 0.5  
+DOCUMENTED DIFFERENCE  Jin 2020 LBO yz GVM2: pump (nm)                got   885.327  documented   885.300  Jin: 864
+DOCUMENTED DIFFERENCE  Jin 2020 LBO yz GVM2: theta (deg)              got    37.468  documented    37.470  Jin: 33.9
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM1: pump (nm)            got   637.870  ref   638.000  tol 0.6  in range
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM1: angle (deg)          got    55.221  ref    55.200  tol 0.05  in range
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM3: pump (nm)            got   841.506  ref   842.000  tol 0.6  in range
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM3: angle (deg)          got    47.101  ref    47.100  tol 0.05  in range
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM2: pump (nm)            got  1204.842  ref  1205.000  tol 0.6  EXTRAPOLATED: daughters 2.41 um > 1.908 um
+PASS  Jin 2020 YCOB (Umemura 2001) xy GVM2: angle (deg)          got    60.495  ref    60.500  tol 0.05  EXTRAPOLATED: daughters 2.41 um > 1.908 um
+PASS  Jin 2020 YCOB (Umemura 2001) yz GVM2: pump (nm)            got  1243.588  ref  1244.000  tol 0.6  EXTRAPOLATED: daughters 2.49 um > 1.908 um
+PASS  Jin 2020 YCOB (Umemura 2001) yz GVM2: angle (deg)          got    17.059  ref    17.100  tol 0.05  EXTRAPOLATED: daughters 2.49 um > 1.908 um
+DOCUMENTED DIFFERENCE  SHG LBO type I xy 1.0642 um (Lin 1990 crystal): phi got    11.601  documented    11.600  Lin: 11.8
+DOCUMENTED DIFFERENCE  SHG KTP type II xy 1.0642 um (Shoji 1997 crystal): phi got    23.402  documented    23.400  Shoji: 24.4
+DOCUMENTED DIFFERENCE  SHG KTA type II xz 1.3188 um (Feve): theta     got    63.501  documented    63.500  Kato 1994: 64.2
+DOCUMENTED DIFFERENCE  SHG KTA type II xz 1.3188 um (Fenimore): theta got    62.920  documented    62.920  Kato 1994: 64.2
+DOCUMENTED DIFFERENCE  SHG KTA type II xy 1.0642 um (Feve): no PM     got None  (Kato 1994: 57.8, other crystal)
+DOCUMENTED DIFFERENCE  KTA (Feve) xy SHG cutoff = NCPM along y (um)   got     1.076  documented     1.076  
+DOCUMENTED DIFFERENCE  SHG CTA type II xy 1.32 um (Cheng 1993 crystal): phi got    65.590  documented    65.590  Cheng: 64.5
+PASS  SHG CTA type II xy 1.3188 um vs Mikami 2011: phi           got    66.008  ref    66.200  tol 0.25  
+PASS  SHG CTA type II yz 1.3188 um vs Mikami 2011: theta         got    77.371  ref    77.400  tol 0.25  
+PASS  SHG CTA type II noncritical along x vs Mikami: lambda (um) got     1.556  ref     1.556  tol 0.001  
+PASS  SHG CTA type II noncritical along y vs Mikami: lambda (um) got     1.284  ref     1.284  tol 0.001  
+
+TABLE2 VALIDATION: 45/45 passed; documented differences unchanged: 9/9 -> PASS

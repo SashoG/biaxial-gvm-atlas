@@ -1,0 +1,23 @@
+== [S97] KTP type II SHG 1.064 um, xy plane, phi = 24.4 deg, Shoji tensor (VALIDATION)
+PASS  KTP |d_eff| (D vectors) vs Shoji 3.4                           got   +3.3928 ref   +3.4000 diff -7.18e-03 pm/V (tol 0.05)
+      with E vectors: 3.3875 pm/V; with the Pack 2004 tensor of set 'KTP': 3.4548 pm/V
+
+== [P05] Eqs. (13)-(14), YCOB type I SHG, closed form with rho = 0 vs t1cat.deff with D vectors (VALIDATION)
+PASS  YCOB xz (theta 31.7, phi 0.0): |d_eff| t1cat vs Eq. (13)       got   +0.6513 ref   +0.6513 diff +0.00e+00 pm/V (tol 1e-06)
+PASS  YCOB xz (theta 31.7, phi 180.0): |d_eff| t1cat vs Eq. (13)     got   +1.0512 ref   +1.0512 diff +0.00e+00 pm/V (tol 1e-06)
+PASS  YCOB xz (theta 20.0, phi 0.0): |d_eff| t1cat vs Eq. (13)       got   +0.3332 ref   +0.3332 diff +0.00e+00 pm/V (tol 1e-06)
+PASS  YCOB xz (theta 60.0, phi 180.0): |d_eff| t1cat vs Eq. (13)     got   +1.5205 ref   +1.5205 diff +0.00e+00 pm/V (tol 1e-06)
+PASS  YCOB xy (phi 35.3): |d_eff| t1cat vs Eq. (14)                  got   +0.3409 ref   +0.3409 diff -1.11e-16 pm/V (tol 1e-06)
+PASS  YCOB xy (phi 75.0): |d_eff| t1cat vs Eq. (14)                  got   +0.5699 ref   +0.5699 diff +0.00e+00 pm/V (tol 1e-06)
+PASS  YCOB xy (phi 120.0): |d_eff| t1cat vs Eq. (14)                 got   +0.5110 ref   +0.5110 diff +1.11e-16 pm/V (tol 1e-06)
+
+== [P05/Aka] measured YCOB d_eff (type I SHG 1.064 um): order of the four values (CROSS-CHECK)
+      ( 31.7,   0.0): t1cat |d_eff| 0.651 pm/V (modes ss->f, |dn| at this direction 1.1e-03); Aka 0.78; ratio Aka/t1cat 1.20
+      ( 31.7, 180.0): t1cat |d_eff| 1.051 pm/V (modes ss->f, |dn| at this direction 1.1e-03); Aka 1.35; ratio Aka/t1cat 1.28
+      ( 90.0,  35.3): t1cat |d_eff| 0.341 pm/V (modes ss->f, |dn| at this direction 6.0e-04); Aka 0.39; ratio Aka/t1cat 1.14
+      (114.0, 145.0): t1cat |d_eff| 0.844 pm/V (modes ss->f, |dn| at this direction 2.5e-03); Aka 1.82; ratio Aka/t1cat 2.16
+      left out of the order check: [(114.0, 145.0)] (not phase-matched with our indices; see comment in the code)
+PASS  order of |d_eff| (smallest -> largest): Aka [(90.0, 35.3), (31.7, 0.0), (31.7, 180.0)]; t1cat [(90.0, 35.3), (31.7, 0.0), (31.7, 180.0)]
+PASS  octant asymmetry: |d_eff|(31.7, 180) > |d_eff|(31.7, 0)  (1.051 vs 0.651; Aka 1.35 vs 0.78)
+
+BENCH14 VALIDATION: 8/8; CROSS-CHECKS: 2/2 -> PASS

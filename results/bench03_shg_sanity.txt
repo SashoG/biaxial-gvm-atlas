@@ -1,0 +1,9 @@
+LBO              1.0642 I_fss   xy  angle= 11.601  |deff|=0.833 pm/V   lit: phi=11.6 (Kato 1994 / Lin et al.), d_eff~0.83
+LBO              1.0642 II_fsf  yz  angle= 20.450  |deff|=0.628 pm/V   lit: theta=20-22 (type II yz), see Jin/SNLO
+KTP              1.0642 II_fsf  xy  angle= 23.402  |deff|=3.477 pm/V   lit: phi~23-25 (flux KTP), d_eff~3.3
+KTA              1.0642 II_fsf  xy  angle=none  |deff|=- pm/V   lit: phi=57.8 obs., 57.6 calc. (Kato 1994 Table I)
+KTA (Kato 1994)  1.0642 II_fsf  xy  angle= 57.599  |deff|=2.685 pm/V   lit: phi=57.8 obs., 57.6 calc. (Kato 1994 Table I)
+KTA              1.3188 II_fsf  xz  angle= 63.501  |deff|=3.258 pm/V   lit: theta=64.2 (Kato 1994 Table I, 1.3188y+1.3188z -> y)
+KTA (Kato 1994)  1.3188 II_fsf  xz  angle= 64.248  |deff|=3.278 pm/V   lit: theta=64.2 (Kato 1994 Table I)
+CTA              1.3200 II_fsf  xy  angle= 65.590  |deff|=2.322 pm/V   lit: phi=64.5 obs. (Cheng 1993, 1.32 um)
+RTP              1.0642 II_fsf  xz  angle=none  |deff|=- pm/V   lit: theta~? (RTP type II xz) — informative

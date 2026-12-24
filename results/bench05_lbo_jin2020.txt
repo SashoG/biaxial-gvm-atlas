@@ -1,0 +1,14 @@
+== degenerate type II, principal planes
+II_fsf xz g_sym=0: theta=  5.15 lp=  645.5 nm deff=-0.658
+II_fsf yz g_s=0: theta= 31.92 lp=  489.7 nm deff=-0.569
+II_fsf yz g_i=0: theta= 37.47 lp=  885.3 nm deff=-0.532
+II_ffs xz g_sym=0: theta=  5.15 lp=  645.5 nm deff=-0.658
+II_ffs yz g_s=0: theta= 37.47 lp=  885.3 nm deff=-0.532
+II_ffs yz g_i=0: theta= 31.92 lp=  489.7 nm deff=-0.569
+== nondegenerate, xz plane (phi=0): one daughter fixed at 1550 / 1310 nm, Dk=0 and GVM1 (g=0)
+I_fss xz fixed s=1550 g_s=0: theta= 33.43 lp= 602.6 ls(s)= 1550.0 li(s)=  985.8 deff=+0.000
+I_fss xz fixed i=1550 g_i=0: theta= 33.43 lp= 602.6 ls(s)=  985.8 li(s)= 1550.0 deff=+0.000
+II_fsf xz fixed i=1550 g_s=0: theta= 22.34 lp= 516.5 ls(s)=  774.7 li(f)= 1550.0 deff=-0.450
+II_fsf xz fixed i=1310 g_s=0: theta= 16.33 lp= 515.6 ls(s)=  850.2 li(f)= 1310.0 deff=-0.550
+II_ffs xz fixed s=1550 g_i=0: theta= 22.34 lp= 516.5 ls(f)= 1550.0 li(s)=  774.7 deff=-0.450
+II_ffs xz fixed s=1310 g_i=0: theta= 16.33 lp= 515.6 ls(f)= 1310.0 li(s)=  850.2 deff=-0.550

@@ -1,0 +1,84 @@
+Bench07: OE 622047 points vs dielectric-frame rotation about x (BiBO, LPR2010 Sellmeier)
+columns: d_theta_PM at nominal wavelengths [deg]; d_deff/deff [%]; shift of the GVM-condition point
+         dGVM_res: change of the GVM condition (fs/mm) at the nominal wavelengths and re-phase-matched cut
+         (deg/EPM-deg points: pump lp [nm]; nondegenerate: signal ls at fixed pump [nm]) and of its cut [deg]
+
+Baseline (no rotation):
+  A xz oeo modes(p,s,i)=fsf cut= 45.964 (OE 45.97) |deff|=2.224  cond-point x=  682.24 nm cut= 45.968
+  B xz oeo modes(p,s,i)=fsf cut= 41.366 (OE 41.36) |deff|=2.402  cond-point x= 1155.79 nm cut= 41.363
+  G xz eoo modes(p,s,i)=ffs cut= 67.705 (OE 67.74) |deff|=1.214  cond-point x=  773.63 nm cut= 67.743
+  C xz oeo modes(p,s,i)=fsf cut= 46.113 (OE 46.11) |deff|=2.218  cond-point x= 1116.84 nm cut= 46.110
+  H xy oee modes(p,s,i)=ffs cut= 45.070 (OE 44.92) |deff|=1.660  cond-point x=  622.29 nm cut= 44.919
+  D xz oeo modes(p,s,i)=fsf cut= 43.769 (OE 43.77) |deff|=2.311  cond-point x=  869.58 nm cut= 43.770
+  K xz eoo modes(p,s,i)=ffs cut= 48.225 (OE 48.23) |deff|=2.132  cond-point x= 1335.83 nm cut= 48.230
+  E xz ooe modes(p,s,i)=fss cut= 11.036 (OE 11.04) |deff|=3.141  cond-point x=  818.70 nm cut= 11.036
+
+Scenario model=inv2 span=+1.5 deg (0.4->1.5 um) lam0=0.6328 um
+  A: alpha(p,s,i)=(+0.09,+0.51,+0.51) deg | dtheta_PM=-0.0019 deg | d|deff|=+1.31% | dGVM_res=+0.03 fs/mm | dx=+0.056 nm | dcut=-0.0035 deg
+  B: alpha(p,s,i)=(+0.15,+0.45,+0.58) deg | dtheta_PM=-0.0022 deg | d|deff|=+1.71% | dGVM_res=+0.05 fs/mm | dx=+3.245 nm | dcut=+0.0408 deg
+  G: alpha(p,s,i)=(-0.27,+0.21,+0.56) deg | dtheta_PM=-0.0013 deg | d|deff|=-0.10% | dGVM_res=-0.00 fs/mm | dx=+0.000 nm | dcut=-0.0013 deg
+  C: alpha(p,s,i)=(+0.44,+0.59,+0.59) deg | dtheta_PM=-0.0040 deg | d|deff|=+2.21% | dGVM_res=+0.02 fs/mm | dx=+0.063 nm | dcut=-0.0029 deg
+  H: alpha(p,s,i)=(-0.55,-0.02,+0.57) deg | dtheta_PM=+0.0131 deg | d|deff|=-1.17% | dGVM_res=-0.00 fs/mm | dx=+0.002 nm | dcut=+0.0122 deg
+  D: alpha(p,s,i)=(+0.30,+0.56,+0.56) deg | dtheta_PM=-0.0033 deg | d|deff|=+1.95% | dGVM_res=+0.02 fs/mm | dx=+0.064 nm | dcut=-0.0033 deg
+  K: alpha(p,s,i)=(+0.24,+0.50,+0.58) deg | dtheta_PM=-0.0025 deg | d|deff|=+1.58% | dGVM_res=+0.01 fs/mm | dx=-0.061 nm | dcut=-0.0010 deg
+  E: alpha(p,s,i)=(+0.26,+0.55,+0.55) deg | dtheta_PM=+0.0144 deg | d|deff|=-0.46% | dGVM_res=+0.05 fs/mm | dx=+0.120 nm | dcut=+0.0144 deg
+
+Scenario model=inv2 span=-1.5 deg (0.4->1.5 um) lam0=0.6328 um
+  A: alpha(p,s,i)=(-0.09,-0.51,-0.51) deg | dtheta_PM=-0.0019 deg | d|deff|=-1.41% | dGVM_res=+0.03 fs/mm | dx=+0.056 nm | dcut=-0.0035 deg
+  B: alpha(p,s,i)=(-0.15,-0.45,-0.58) deg | dtheta_PM=-0.0022 deg | d|deff|=-1.88% | dGVM_res=+0.05 fs/mm | dx=+3.245 nm | dcut=+0.0408 deg
+  G: alpha(p,s,i)=(+0.27,-0.21,-0.56) deg | dtheta_PM=-0.0013 deg | d|deff|=+0.10% | dGVM_res=-0.00 fs/mm | dx=+0.000 nm | dcut=-0.0013 deg
+  C: alpha(p,s,i)=(-0.44,-0.59,-0.59) deg | dtheta_PM=-0.0040 deg | d|deff|=-2.40% | dGVM_res=+0.02 fs/mm | dx=+0.063 nm | dcut=-0.0029 deg
+  H: alpha(p,s,i)=(+0.55,+0.02,-0.57) deg | dtheta_PM=+0.0131 deg | d|deff|=+1.17% | dGVM_res=-0.00 fs/mm | dx=+0.002 nm | dcut=+0.0122 deg
+  D: alpha(p,s,i)=(-0.30,-0.56,-0.56) deg | dtheta_PM=-0.0033 deg | d|deff|=-2.14% | dGVM_res=+0.02 fs/mm | dx=+0.064 nm | dcut=-0.0033 deg
+  K: alpha(p,s,i)=(-0.24,-0.50,-0.58) deg | dtheta_PM=-0.0025 deg | d|deff|=-1.70% | dGVM_res=+0.01 fs/mm | dx=-0.061 nm | dcut=-0.0010 deg
+  E: alpha(p,s,i)=(-0.26,-0.55,-0.55) deg | dtheta_PM=+0.0144 deg | d|deff|=+0.42% | dGVM_res=+0.05 fs/mm | dx=+0.120 nm | dcut=+0.0144 deg
+
+Scenario model=inv2 span=+1.5 deg (0.4->1.5 um) lam0=1.064 um
+  A: alpha(p,s,i)=(-0.33,+0.09,+0.09) deg | dtheta_PM=-0.0009 deg | d|deff|=-0.56% | dGVM_res=-0.02 fs/mm | dx=-0.042 nm | dcut=+0.0002 deg
+  B: alpha(p,s,i)=(-0.27,+0.03,+0.16) deg | dtheta_PM=-0.0007 deg | d|deff|=-0.32% | dGVM_res=-0.03 fs/mm | dx=-1.767 nm | dcut=-0.0240 deg
+  G: alpha(p,s,i)=(-0.68,-0.20,+0.14) deg | dtheta_PM=-0.0013 deg | d|deff|=-1.69% | dGVM_res=-0.01 fs/mm | dx=+0.009 nm | dcut=-0.0023 deg
+  C: alpha(p,s,i)=(+0.02,+0.18,+0.18) deg | dtheta_PM=-0.0002 deg | d|deff|=+0.43% | dGVM_res=+0.00 fs/mm | dx=+0.004 nm | dcut=-0.0002 deg
+  H: alpha(p,s,i)=(-0.97,-0.44,+0.15) deg | dtheta_PM=+0.0099 deg | d|deff|=+0.72% | dGVM_res=+0.01 fs/mm | dx=-0.007 nm | dcut=+0.0137 deg
+  D: alpha(p,s,i)=(-0.11,+0.14,+0.14) deg | dtheta_PM=-0.0003 deg | d|deff|=+0.06% | dGVM_res=-0.00 fs/mm | dx=-0.013 nm | dcut=-0.0003 deg
+  K: alpha(p,s,i)=(-0.18,+0.08,+0.16) deg | dtheta_PM=-0.0005 deg | d|deff|=-0.21% | dGVM_res=-0.01 fs/mm | dx=+0.037 nm | dcut=-0.0014 deg
+  E: alpha(p,s,i)=(-0.16,+0.13,+0.13) deg | dtheta_PM=+0.0010 deg | d|deff|=-0.11% | dGVM_res=+0.00 fs/mm | dx=+0.003 nm | dcut=+0.0010 deg
+
+Scenario model=lin span=+1.5 deg (0.4->1.5 um) lam0=0.6328 um
+  A: alpha(p,s,i)=(+0.07,+1.00,+1.00) deg | dtheta_PM=-0.0072 deg | d|deff|=+2.24% | dGVM_res=+0.33 fs/mm | dx=+0.735 nm | dcut=-0.0273 deg
+  B: alpha(p,s,i)=(+0.12,+0.71,+1.76) deg | dtheta_PM=+0.0013 deg | d|deff|=+4.18% | dGVM_res=+0.21 fs/mm | dx=+12.524 nm | dcut=+0.1665 deg
+  G: alpha(p,s,i)=(-0.14,+0.19,+1.46) deg | dtheta_PM=-0.0079 deg | d|deff|=+0.09% | dGVM_res=+0.17 fs/mm | dx=-0.197 nm | dcut=+0.0129 deg
+  C: alpha(p,s,i)=(+0.66,+2.18,+2.18) deg | dtheta_PM=-0.0382 deg | d|deff|=+5.31% | dGVM_res=-0.08 fs/mm | dx=-0.340 nm | dcut=-0.0440 deg
+  H: alpha(p,s,i)=(-0.23,-0.01,+1.62) deg | dtheta_PM=+0.0803 deg | d|deff|=-4.51% | dGVM_res=-0.67 fs/mm | dx=+0.345 nm | dcut=-0.1022 deg
+  D: alpha(p,s,i)=(+0.32,+1.51,+1.51) deg | dtheta_PM=-0.0189 deg | d|deff|=+3.77% | dGVM_res=+0.28 fs/mm | dx=+0.767 nm | dcut=-0.0189 deg
+  K: alpha(p,s,i)=(+0.23,+0.96,+1.86) deg | dtheta_PM=-0.0284 deg | d|deff|=+2.31% | dGVM_res=+0.37 fs/mm | dx=-1.941 nm | dcut=+0.0193 deg
+  E: alpha(p,s,i)=(+0.25,+1.37,+1.37) deg | dtheta_PM=+0.0866 deg | d|deff|=-1.19% | dGVM_res=+0.93 fs/mm | dx=+2.448 nm | dcut=+0.0871 deg
+
+Scenario model=inv2 span=+3.0 deg (0.4->1.5 um) lam0=0.6328 um
+  A: alpha(p,s,i)=(+0.18,+1.01,+1.01) deg | dtheta_PM=-0.0077 deg | d|deff|=+2.52% | dGVM_res=+0.10 fs/mm | dx=+0.226 nm | dcut=-0.0138 deg
+  B: alpha(p,s,i)=(+0.30,+0.90,+1.15) deg | dtheta_PM=-0.0086 deg | d|deff|=+3.26% | dGVM_res=+0.20 fs/mm | dx=+11.457 nm | dcut=+0.1429 deg
+  G: alpha(p,s,i)=(-0.54,+0.43,+1.11) deg | dtheta_PM=-0.0051 deg | d|deff|=-0.20% | dGVM_res=-0.00 fs/mm | dx=+0.002 nm | dcut=-0.0053 deg
+  C: alpha(p,s,i)=(+0.88,+1.19,+1.19) deg | dtheta_PM=-0.0160 deg | d|deff|=+4.21% | dGVM_res=+0.06 fs/mm | dx=+0.254 nm | dcut=-0.0116 deg
+  H: alpha(p,s,i)=(-1.11,-0.05,+1.14) deg | dtheta_PM=+0.0526 deg | d|deff|=-2.33% | dGVM_res=-0.01 fs/mm | dx=+0.007 nm | dcut=+0.0488 deg
+  D: alpha(p,s,i)=(+0.61,+1.12,+1.12) deg | dtheta_PM=-0.0133 deg | d|deff|=+3.72% | dGVM_res=+0.10 fs/mm | dx=+0.258 nm | dcut=-0.0133 deg
+  K: alpha(p,s,i)=(+0.48,+1.00,+1.16) deg | dtheta_PM=-0.0100 deg | d|deff|=+3.03% | dGVM_res=+0.05 fs/mm | dx=-0.245 nm | dcut=-0.0040 deg
+  E: alpha(p,s,i)=(+0.52,+1.10,+1.10) deg | dtheta_PM=+0.0576 deg | d|deff|=-0.97% | dGVM_res=+0.19 fs/mm | dx=+0.483 nm | dcut=+0.0577 deg
+
+Scenario model=lin span=-3.0 deg (0.4->1.5 um) lam0=0.6328 um
+  A: alpha(p,s,i)=(-0.13,-1.99,-1.99) deg | dtheta_PM=-0.0289 deg | d|deff|=-5.57% | dGVM_res=+1.30 fs/mm | dx=+2.983 nm | dcut=-0.1099 deg
+  B: alpha(p,s,i)=(-0.24,-1.43,-3.52) deg | dtheta_PM=+0.0047 deg | d|deff|=-10.79% | dGVM_res=+0.84 fs/mm | dx=+41.203 nm | dcut=+0.5423 deg
+  G: alpha(p,s,i)=(+0.27,-0.39,-2.92) deg | dtheta_PM=-0.0315 deg | d|deff|=-0.25% | dGVM_res=+0.68 fs/mm | dx=-0.785 nm | dcut=+0.0516 deg
+  C: alpha(p,s,i)=(-1.32,-4.37,-4.37) deg | dtheta_PM=-0.1531 deg | d|deff|=-16.22% | dGVM_res=-0.32 fs/mm | dx=-1.314 nm | dcut=-0.1752 deg
+  H: alpha(p,s,i)=(+0.46,+0.03,-3.25) deg | dtheta_PM=+0.3236 deg | d|deff|=+8.88% | dGVM_res=-2.69 fs/mm | dx=+1.357 nm | dcut=-0.4020 deg
+  D: alpha(p,s,i)=(-0.65,-3.02,-3.02) deg | dtheta_PM=-0.0756 deg | d|deff|=-10.66% | dGVM_res=+1.13 fs/mm | dx=+3.099 nm | dcut=-0.0761 deg
+  K: alpha(p,s,i)=(-0.46,-1.92,-3.71) deg | dtheta_PM=-0.1137 deg | d|deff|=-6.41% | dGVM_res=+1.47 fs/mm | dx=-7.721 nm | dcut=+0.0764 deg
+  E: alpha(p,s,i)=(-0.51,-2.74,-2.74) deg | dtheta_PM=+0.3454 deg | d|deff|=+1.99% | dGVM_res=+3.75 fs/mm | dx=+10.157 nm | dcut=+0.3526 deg
+
+Worst case over scenarios (|max|):
+  A: dtheta_PM 0.0289 deg, d|deff| 5.57%, dGVM residual 1.30 fs/mm (other arm 169.5), dx 2.983 nm, dcut 0.1099 deg
+  B: dtheta_PM 0.0086 deg, d|deff| 10.79%, dGVM residual 0.84 fs/mm (other arm 137.2), dx 41.203 nm, dcut 0.5423 deg
+  G: dtheta_PM 0.0315 deg, d|deff| 1.69%, dGVM residual 0.68 fs/mm (other arm 254.2), dx 0.785 nm, dcut 0.0516 deg
+  C: dtheta_PM 0.1531 deg, d|deff| 16.22%, dGVM residual 0.32 fs/mm (other arm 166.4), dx 1.314 nm, dcut 0.1752 deg
+  H: dtheta_PM 0.3236 deg, d|deff| 8.88%, dGVM residual 2.69 fs/mm (other arm 297.0), dx 1.357 nm, dcut 0.4020 deg
+  D: dtheta_PM 0.0756 deg, d|deff| 10.66%, dGVM residual 1.13 fs/mm (other arm 72.8), dx 3.099 nm, dcut 0.0761 deg
+  K: dtheta_PM 0.1137 deg, d|deff| 6.41%, dGVM residual 1.47 fs/mm (other arm 96.7), dx 7.721 nm, dcut 0.0764 deg
+  E: dtheta_PM 0.3454 deg, d|deff| 1.99%, dGVM residual 3.75 fs/mm (other arm 0.0), dx 10.157 nm, dcut 0.3526 deg

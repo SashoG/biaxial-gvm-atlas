@@ -1,0 +1,15 @@
+# output of the scripts that is not part of the published data
+/figures/
+/results/atlas/fig_*.png
+# raw atlas: distributed as results/atlas/atlas_raw_csv.zip
+/results/atlas/*__*.csv
+
+# clutter
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+desktop.ini
+Thumbs.db
+.DS_Store

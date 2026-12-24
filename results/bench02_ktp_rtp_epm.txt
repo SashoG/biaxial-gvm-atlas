@@ -1,0 +1,16 @@
+== KTP: n(1.064) = 1.7379, 1.7455, 1.8297
+  phi= 0: theta=49.23 lam_pair=1904.4 nm rho_max=2.76 deg
+  phi=15: theta=48.62 lam_pair=1902.9 nm rho_max=2.75 deg
+  phi=30: theta=46.96 lam_pair=1899.0 nm rho_max=2.72 deg
+  phi=45: theta=44.70 lam_pair=1893.6 nm rho_max=2.66 deg
+  phi=60: theta=42.49 lam_pair=1888.6 nm rho_max=2.59 deg
+  phi=75: theta=40.91 lam_pair=1885.0 nm rho_max=2.54 deg
+  phi=90: theta=40.34 lam_pair=1883.8 nm rho_max=2.52 deg
+== RTP: n(1.064) = 1.7657, 1.7743, 1.8527
+  phi= 0: theta=52.69 lam_pair=1920.5 nm rho_max=2.52 deg
+  phi=15: theta=51.98 lam_pair=1917.7 nm rho_max=2.51 deg
+  phi=30: theta=50.02 lam_pair=1910.3 nm rho_max=2.49 deg
+  phi=45: theta=47.37 lam_pair=1900.6 nm rho_max=2.44 deg
+  phi=60: theta=44.75 lam_pair=1891.4 nm rho_max=2.38 deg
+  phi=75: theta=42.89 lam_pair=1885.2 nm rho_max=2.33 deg
+  phi=90: theta=42.22 lam_pair=1883.0 nm rho_max=2.31 deg

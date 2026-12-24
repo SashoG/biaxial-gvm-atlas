@@ -1,0 +1,37 @@
+== LBO-yz
+  II_fsf g_s=0: theta= 31.92 lp=  489.7 nm deff=-0.569
+  II_fsf g_i=0: theta= 37.47 lp=  885.3 nm deff=-0.532
+  II_ffs g_s=0: theta= 37.47 lp=  885.3 nm deff=-0.532
+  II_ffs g_i=0: theta= 31.92 lp=  489.7 nm deff=-0.569
+== YCOB-yz
+  II_fsf g_i=0: theta= 30.84 lp= 1232.1 nm deff=+0.154
+  II_ffs g_s=0: theta= 30.84 lp= 1232.1 nm deff=+0.154
+== YCOB-xy
+  II_fsf g_s=0: phi= 55.65 lp=  637.8 nm deff=-0.311
+  II_fsf g_s=0: phi=124.35 lp=  637.8 nm deff=-0.311
+  II_fsf g_i=0: phi= 60.59 lp= 1178.5 nm deff=-0.163
+  II_fsf g_i=0: phi=119.41 lp= 1178.5 nm deff=-0.163
+  II_fsf g_sym=0: phi= 47.73 lp=  835.3 nm deff=-0.569
+  II_fsf g_sym=0: phi=132.27 lp=  835.3 nm deff=-0.569
+  II_ffs g_s=0: phi= 60.59 lp= 1178.5 nm deff=-0.163
+  II_ffs g_s=0: phi=119.41 lp= 1178.5 nm deff=-0.163
+  II_ffs g_i=0: phi= 55.65 lp=  637.8 nm deff=-0.311
+  II_ffs g_i=0: phi=124.35 lp=  637.8 nm deff=-0.311
+  II_ffs g_sym=0: phi= 47.73 lp=  835.3 nm deff=-0.569
+  II_ffs g_sym=0: phi=132.27 lp=  835.3 nm deff=-0.569
+== YCOB (Umemura 2001, extended to 2.6 um)-yz
+  II_fsf g_i=0: theta= 17.06 lp= 1243.6 nm deff=+0.088
+  II_ffs g_s=0: theta= 17.06 lp= 1243.6 nm deff=+0.088
+== YCOB (Umemura 2001, extended to 2.6 um)-xy
+  II_fsf g_s=0: phi= 55.22 lp=  637.9 nm deff=-0.325
+  II_fsf g_s=0: phi=124.78 lp=  637.9 nm deff=-0.325
+  II_fsf g_i=0: phi= 60.50 lp= 1204.8 nm deff=-0.166
+  II_fsf g_i=0: phi=119.50 lp= 1204.8 nm deff=-0.166
+  II_fsf g_sym=0: phi= 47.10 lp=  841.5 nm deff=-0.590
+  II_fsf g_sym=0: phi=132.90 lp=  841.5 nm deff=-0.590
+  II_ffs g_s=0: phi= 60.50 lp= 1204.8 nm deff=-0.166
+  II_ffs g_s=0: phi=119.50 lp= 1204.8 nm deff=-0.166
+  II_ffs g_i=0: phi= 55.22 lp=  637.9 nm deff=-0.325
+  II_ffs g_i=0: phi=124.78 lp=  637.9 nm deff=-0.325
+  II_ffs g_sym=0: phi= 47.10 lp=  841.5 nm deff=-0.590
+  II_ffs g_sym=0: phi=132.90 lp=  841.5 nm deff=-0.590

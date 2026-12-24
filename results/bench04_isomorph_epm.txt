@@ -1,0 +1,40 @@
+== KTP: Kim phi=0: lp=952.19 nm theta=49.2 deff=2.8; Kim ranges theta 40.3-49.2, lp 941.9-952.2
+   ours phi= 0: theta= 49.23 lp=  952.19 nm deff= 2.84 pm/V rho_max=2.76 deg
+   ours phi=45: theta= 44.70 lp=  946.82 nm deff= 1.93 pm/V rho_max=2.66 deg
+   ours phi=90: theta= 40.34 lp=  941.90 nm deff= 1.31 pm/V rho_max=2.52 deg
+== RTP: Kim phi=0: lp=964.98 nm theta=52.8 deff=3.17; Kim ranges theta 42.7-52.8, lp 950.3-965.0
+   ours phi= 0: theta= 52.69 lp=  960.24 nm deff= 3.17 pm/V rho_max=2.52 deg
+   ours phi=45: theta= 47.37 lp=  950.28 nm deff= 2.07 pm/V rho_max=2.44 deg
+   ours phi=90: theta= 42.22 lp=  941.51 nm deff= 1.33 pm/V rho_max=2.31 deg
+== RTA: Kim phi=0: lp=1035.27 nm theta=53.9 deff=3.17; Kim ranges theta 45.1-53.9, lp 1023.4-1035.3
+   ours phi= 0: theta= 53.85 lp= 1035.27 nm deff= 3.17 pm/V rho_max=2.17 deg
+   ours phi=45: theta= 49.41 lp= 1029.07 nm deff= 2.23 pm/V rho_max=2.13 deg
+   ours phi=90: theta= 45.10 lp= 1023.40 nm deff= 1.54 pm/V rho_max=2.06 deg
+== KTA: Kim phi=0: lp=1051.4 nm theta=48.1 deff=2.71; Kim ranges theta 42.3-48.1, lp 1032.0-1051.4
+   ours phi= 0: theta= 48.05 lp= 1051.40 nm deff= 2.71 pm/V rho_max=2.26 deg
+   ours phi=45: theta= 45.14 lp= 1041.63 nm deff= 2.07 pm/V rho_max=2.25 deg
+   ours phi=90: theta= 42.33 lp= 1032.02 nm deff= 1.55 pm/V rho_max=2.21 deg
+== KTA (Kato 1994): Kim phi=0: lp=1051.4 nm theta=48.1 deff=2.71; Kim ranges theta 42.3-48.1, lp 1032.0-1051.4
+   ours phi= 0: theta= 52.84 lp=  953.00 nm deff= 2.90 pm/V rho_max=2.48 deg
+   ours phi=45: theta= 48.22 lp=  943.19 nm deff= 2.15 pm/V rho_max=2.44 deg
+   ours phi=90: theta= 43.75 lp=  933.78 nm deff= 1.59 pm/V rho_max=2.35 deg
+== CTA: Kim phi=0: lp=1034.0 nm theta=69.4 deff=3.18; Kim ranges theta 47.3-69.4, lp 1026.1-1034.0
+   ours phi= 0: theta= 70.01 lp= 1026.76 nm deff= 3.20 pm/V rho_max=1.34 deg
+   ours phi=45: theta= 60.31 lp= 1017.34 nm deff= 2.34 pm/V rho_max=1.59 deg
+   ours phi=90: theta= 51.51 lp= 1008.23 nm deff= 1.64 pm/V rho_max=1.63 deg
+== RTP (Guillien 2003): Kim phi=0: lp=964.98 nm theta=52.8 deff=3.17; Kim ranges theta 42.7-52.8, lp 950.3-965.0
+   ours phi= 0: theta= 52.77 lp=  964.98 nm deff= 3.17 pm/V rho_max=2.62 deg
+   ours phi=45: theta= 47.63 lp=  957.44 nm deff= 2.08 pm/V rho_max=2.55 deg
+   ours phi=90: theta= 42.66 lp=  950.26 nm deff= 1.34 pm/V rho_max=2.42 deg
+== KTA (Feve 2000): Kim phi=0: lp=1051.4 nm theta=48.1 deff=2.71; Kim ranges theta 42.3-48.1, lp 1032.0-1051.4
+   ours phi= 0: theta= 48.05 lp= 1051.40 nm deff= 2.71 pm/V rho_max=2.26 deg
+   ours phi=45: theta= 45.14 lp= 1041.63 nm deff= 2.07 pm/V rho_max=2.25 deg
+   ours phi=90: theta= 42.33 lp= 1032.02 nm deff= 1.55 pm/V rho_max=2.21 deg
+== RTA (Feve 2000): Kim phi=0: lp=1035.27 nm theta=53.9 deff=3.17; Kim ranges theta 45.1-53.9, lp 1023.4-1035.3
+   ours phi= 0: theta= 53.88 lp= 1023.40 nm deff= 3.17 pm/V rho_max=2.14 deg
+   ours phi=45: theta= 49.33 lp= 1015.69 nm deff= 2.20 pm/V rho_max=2.05 deg
+   ours phi=90: theta= 44.84 lp= 1009.37 nm deff= 1.53 pm/V rho_max=1.95 deg
+== CTA (Feve 2000): Kim phi=0: lp=1034.0 nm theta=69.4 deff=3.18; Kim ranges theta 47.3-69.4, lp 1026.1-1034.0
+   ours phi= 0: theta= 69.43 lp= 1034.04 nm deff= 3.18 pm/V rho_max=1.58 deg
+   ours phi=45: theta= 57.85 lp= 1029.27 nm deff= 2.26 pm/V rho_max=1.87 deg
+   ours phi=90: theta= 47.30 lp= 1026.09 nm deff= 1.54 pm/V rho_max=1.84 deg

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software or data, please cite both the paper (preferred-citation)
+  and the archived release (this record).
+type: software
+title: "t1cat: group-velocity matching and photon-pair purity in biaxial crystals in and beyond the principal planes"
+abstract: >-
+  Python package, atlas data and figure sources for collinear spontaneous parametric
+  down-conversion in biaxial crystals (KTP, RTP, KTA, RTA, CTA, LBO, BiBO, YCOB) for
+  arbitrary propagation directions: phase matching, the three group-velocity-matching
+  conditions, effective nonlinearity from the displacement vectors, walk-off, and the
+  Schmidt purity of the joint spectral amplitude; for two telecom sources also the pair rate,
+  heralding efficiency and purity with focused beams and single-mode-fibre collection.
+version: 1.0.0
+license: MIT
+# data in results/: CC-BY-4.0 (LICENSE-DATA)
+date-released: "2026-12-24"
+repository-code: "https://github.com/SashoG/biaxial-gvm-atlas"
+# doi: assigned by Zenodo when the GitHub release is published
+authors:
+  - family-names: Gaydardzhiev
+    given-names: Alexander
+    email: a.gaydardzhiev@phys.uni-sofia.bg
+    affiliation: "Faculty of Physics, Sofia University \"St. Kliment Ohridski\", 5 James Bourchier Blvd., 1164 Sofia, Bulgaria"
+    orcid: "https://orcid.org/0000-0001-9419-494X"
+keywords:
+  - spontaneous parametric down-conversion
+  - group-velocity matching
+  - spectral purity
+  - heralded single photons
+  - biaxial crystals
+  - KTP isomorphs
+  - nonlinear optics
+preferred-citation:
+  type: article
+  title: "Group-velocity matching in biaxial crystals in and beyond the principal planes: an atlas of spectrally pure photon-pair sources"
+  authors:
+    - family-names: Gaydardzhiev
+      given-names: Alexander
+      orcid: "https://orcid.org/0000-0001-9419-494X"
+  journal: "Optics & Laser Technology"
+  status: submitted

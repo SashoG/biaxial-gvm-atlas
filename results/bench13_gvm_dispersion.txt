@@ -1,0 +1,46 @@
+== [P10] Table 4: noncritical SHG along the principal axes, set 'BiBO' (VALIDATION, tol 0.15 nm)
+PASS  BiBO NCPM SHG along y z+z->x                               got   545.626 ref   545.700 diff -0.074 nm (tol 0.15) 
+PASS  BiBO NCPM SHG along x z+z->y                               got   614.321 ref   614.300 diff +0.021 nm (tol 0.15) 
+PASS  BiBO NCPM SHG along y z+x->x                               got   690.063 ref   690.000 diff +0.063 nm (tol 0.15) 
+PASS  BiBO NCPM SHG along x z+y->y                               got   793.760 ref   793.700 diff +0.060 nm (tol 0.15) 
+PASS  BiBO NCPM SHG along z y+y->x                               got  1181.547 ref  1181.500 diff +0.047 nm (tol 0.15) 
+PASS  BiBO NCPM SHG along z y+y->x                               got  2272.846 ref  2272.800 diff +0.046 nm (tol 0.15) 
+
+== [P10] Table 5, BIBO x-z: magic pump (k''_s = 0 at degeneracy), theta, 1/v_P - 1/v_S,I (VALIDATION)
+PASS  BiBO (ooe) x-z magic pump lambda_P                         got   788.596 ref   789.000 diff -0.404 nm (tol 0.6) 
+PASS  BiBO (ooe) x-z theta at lambda_P                           got    10.965 ref    10.970 diff -0.005 deg (tol 0.02) 
+PASS  BiBO (ooe) x-z 1/v_P - 1/v_S,I                             got    11.867 ref    11.900 diff -0.033 fs/mm (tol 0.06) 
+PASS  BiBO (eeo) x-z magic pump lambda_P                         got   809.422 ref   810.000 diff -0.578 nm (tol 0.6) 
+PASS  BiBO (eeo) x-z theta at lambda_P                           got    35.108 ref    35.110 diff -0.002 deg (tol 0.02) 
+PASS  BiBO (eeo) x-z 1/v_P - 1/v_S,I                             got    31.528 ref    31.500 diff +0.028 fs/mm (tol 0.06) 
+
+== [L17b] KTP along x: inverse group velocities (CROSS-CHECK: set not stated; tol 0.01 ps/mm)
+PASS  KTP k' along x, 791 nm pol y (ps/mm)                       got     6.028 ref     6.027 diff +0.001 ps/mm (tol 0.01) 
+PASS  KTP k' along x, 1582 nm pol y (ps/mm)                      got     5.880 ref     5.880 diff -0.000 ps/mm (tol 0.01) 
+PASS  KTP k' along x, 1582 nm pol z (ps/mm)                      got     6.175 ref     6.175 diff -0.000 ps/mm (tol 0.01) 
+PASS  KTP k' along x, 612 nm pol y (ps/mm)                       got     6.209 ref     6.209 diff -0.000 ps/mm (tol 0.01) 
+PASS  KTP k' along x, 1224 nm pol z (ps/mm)                      got     6.208 ref     6.208 diff -0.000 ps/mm (tol 0.01) 
+PASS  KTP k' along x, 1224 nm pol y (ps/mm)                      got     5.901 ref     5.903 diff -0.002 ps/mm (tol 0.01) 
+
+== KTP along x, degenerate type II EPM (pump y; daughters y and z): k_p' = (k_s' + k_i')/2
+PASS  KTP along x, D at 791 nm (Laudenbach 2017)                 got     1.010 ref     0.993 diff +0.017  (tol 0.02) 
+PASS  KTP along x, D at 612 nm (Laudenbach 2017)                 got    -0.002 ref    -0.003 diff +0.001  (tol 0.02) 
+PASS  KTP EPM pump along x vs Koenig & Wong 2004 Sellmeier (791.1) got   792.289 ref   791.100 diff +1.189 nm (tol 2) 
+DOCUMENTED DIFFERENCE  KTP EPM pump along x (measured 792.6, Koenig & Wong 2004)  got   792.289 ref   792.289 diff -0.000 nm (tol 0.01) measured 792.6 (diff -0.31 nm)
+
+== [J20] Table III, BiBO-xz GVM points (CROSS-CHECK: Sellmeier not stated; 6 nm, 0.2 deg, 10 % d_eff)
+      GVM1: nearest t1cat point g_s: theta 45.968, pump 682.2 nm, |d_eff| 2.224
+PASS  BiBO-xz GVM1 pump                                          got   682.235 ref   687.000 diff -4.765 nm (tol 6) 
+PASS  BiBO-xz GVM1 theta                                         got    45.968 ref    46.000 diff -0.032 deg (tol 0.2) 
+EXPLAINED  BiBO-xz GVM1 |d_eff|                                 got     2.224 ref     2.500 (-11.0 %, pre-declared tol 10 %). Jin's d_eff is from SNLO; Jin Table I gives d26 = 3.48 pm/V vs 3.2 in our set; scaled by 3.48/3.2: 2.419. Not counted.
+      GVM2: nearest t1cat point g_i: theta 46.110, pump 1116.8 nm, |d_eff| 2.218
+PASS  BiBO-xz GVM2 pump                                          got  1116.841 ref  1119.000 diff -2.159 nm (tol 6) 
+PASS  BiBO-xz GVM2 theta                                         got    46.110 ref    46.000 diff +0.110 deg (tol 0.2) 
+PASS  BiBO-xz GVM2 |d_eff|                                       got     2.218 ref     2.300 diff -0.082 pm/V (tol 0.23) 
+      GVM3: nearest t1cat point g_sym: theta 43.770, pump 869.6 nm, |d_eff| 2.311
+PASS  BiBO-xz GVM3 pump                                          got   869.576 ref   875.000 diff -5.424 nm (tol 6) 
+PASS  BiBO-xz GVM3 theta                                         got    43.770 ref    43.800 diff -0.030 deg (tol 0.2) 
+PASS  BiBO-xz GVM3 |d_eff|                                       got     2.311 ref     2.480 diff -0.169 pm/V (tol 0.248) 
+
+EXPLAINED cross-check differences (not counted): 1
+BENCH13 VALIDATION: 12/12; CROSS-CHECKS: 17/17; documented differences unchanged: 1/1 -> PASS

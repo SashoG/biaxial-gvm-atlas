@@ -1,0 +1,43 @@
+{
+  "title": "t1cat: group-velocity matching and photon-pair purity in biaxial crystals in and beyond the principal planes",
+  "upload_type": "software",
+  "description": "<p>Python package, atlas data and figure sources underlying <em>Group-velocity matching in biaxial crystals in and beyond the principal planes: an atlas of spectrally pure photon-pair sources</em> (A. Gaydardzhiev, submitted to Optics &amp; Laser Technology).</p><p><code>t1cat</code> computes collinear phase matching and the three group-velocity-matching conditions in biaxial crystals for arbitrary propagation directions, the effective nonlinearity from the displacement vectors, the walk-off and the Schmidt purity of the joint spectral amplitude. For two telecom sources (CTA and KTP) it also models a focused pump and collection into single-mode fibre, with walk-off. The repository contains the package, the scripts that regenerate every table and figure of the paper (<code>run_all.py</code>), the benchmarks (<code>run_all_benchmarks.py</code>, including a PASS/FAIL check of every row of the validation tables and an independent recomputation of the off-plane sources), and the atlas data: the raw off-plane solutions for 14 Sellmeier data sets (KTP, RTP, KTA, RTA, CTA, LBO, BiBO, YCOB; eight main and six alternative sets) and three interactions, the principal-plane curves, the purity, robustness and cut-tolerance tables, and the scans and optima of the focused-beam model.</p><p>License: the code (<code>t1cat/</code>, <code>atlas/</code>, <code>benchmarks/</code>, <code>paper_figs/</code>, <code>focused/</code>, <code>checks/</code>, the run scripts) is MIT-licensed (<code>LICENSE</code>); the data files in <code>results/</code> are released under CC BY 4.0 (<code>LICENSE-DATA</code>).</p>",
+  "creators": [
+    {
+      "name": "Gaydardzhiev, Alexander",
+      "affiliation": "Faculty of Physics, Sofia University \"St. Kliment Ohridski\", Sofia, Bulgaria",
+      "orcid": "0000-0001-9419-494X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "spontaneous parametric down-conversion",
+    "group-velocity matching",
+    "spectral purity",
+    "heralded single photons",
+    "biaxial crystals",
+    "KTP isomorphs",
+    "nonlinear optics"
+  ],
+  "language": "eng",
+  "version": "1.0.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/SashoG/biaxial-gvm-atlas",
+      "relation": "isSupplementTo",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1364/OE.622047",
+      "relation": "references",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.23510815",
+      "relation": "references",
+      "resource_type": "software"
+    }
+  ]
+}

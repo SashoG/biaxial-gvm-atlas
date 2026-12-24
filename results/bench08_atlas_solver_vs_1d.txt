@@ -1,0 +1,25 @@
+BiBO             II_fsf phi=  30 g_s   ls=1.3000 li=1.4199 theta_1D= 38.837 2D=( 38.837, 30.000) ok
+BiBO             II_fsf phi=  30 g_i   ls=1.3000 li=2.8469 theta_1D= 31.559 2D=( 31.559, 30.000) ok
+BiBO             II_fsf phi=  30 g_sym ls=1.3000 li=2.4512 theta_1D= 31.898 2D=( 31.898, 30.000) ok
+BiBO             II_fsf phi=  60 g_s   ls=1.3000 li=1.2990 theta_1D= 28.727 2D=( 28.727, 60.000) ok
+BiBO             II_fsf phi=  60 g_sym ls=1.3000 li=2.4427 theta_1D= 13.636 2D=( 13.637, 59.999) ok
+KTP              II_fsf phi=  30 g_s   ls=1.4936 li=1.4936 theta_1D= 51.100 2D=( 51.100, 30.000) ok
+KTP              II_fsf phi=  30 g_s   ls=1.3000 li=1.9888 theta_1D= 43.616 2D=( 43.616, 30.000) ok
+KTP              II_fsf phi=  30 g_i   ls=1.3000 li=2.8226 theta_1D= 40.253 2D=( 40.253, 30.000) ok
+KTP              II_fsf phi=  30 g_sym ls=1.3000 li=2.6928 theta_1D= 40.320 2D=( 40.320, 30.000) ok
+KTP              II_fsf phi=  60 g_s   ls=1.3000 li=1.9258 theta_1D= 39.440 2D=( 39.440, 60.000) ok
+KTP              II_fsf phi=  60 g_i   ls=1.3000 li=2.7910 theta_1D= 35.312 2D=( 35.312, 60.000) ok
+KTP              II_fsf phi=  60 g_sym ls=1.3000 li=2.6598 theta_1D= 35.392 2D=( 35.392, 60.000) ok
+KTP              II_ffs phi=  30 g_i   ls=1.4936 li=1.4936 theta_1D= 51.100 2D=( 51.100, 30.000) ok
+KTP              II_ffs phi=  30 g_i   ls=1.3000 li=1.5801 theta_1D= 56.878 2D=( 56.878, 30.000) ok
+KTP              II_ffs phi=  30 g_sym ls=1.3000 li=2.2661 theta_1D= 60.998 2D=( 60.998, 30.000) ok
+KTP              II_ffs phi=  60 g_i   ls=1.3000 li=1.5584 theta_1D= 52.219 2D=( 52.219, 60.000) ok
+KTP              II_ffs phi=  60 g_sym ls=1.3000 li=2.2471 theta_1D= 56.223 2D=( 56.223, 60.000) ok
+LBO              II_fsf phi=  30 g_i   ls=1.3000 li=1.9746 theta_1D= 19.833 2D=( 19.833, 30.000) ok
+LBO              II_fsf phi=  60 g_s   ls=0.9863 li=0.9863 theta_1D= 57.277 2D=( 57.277, 60.000) ok
+LBO              II_fsf phi=  60 g_i   ls=1.7468 li=1.7468 theta_1D= 62.959 2D=( 62.959, 60.000) ok
+YCOB             II_fsf phi=  30 g_s   ls=1.2922 li=1.2922 theta_1D= 11.353 2D=( 11.353, 30.000) ok
+YCOB             II_fsf phi=  30 g_sym ls=1.3000 li=2.4590 theta_1D= 42.865 2D=( 42.865, 30.000) ok
+KTA (Feve 2000)  II_ffs phi=  30 g_i   ls=1.3000 li=1.7308 theta_1D= 60.867 2D=( 60.867, 30.000) ok
+KTA (Feve 2000)  II_ffs phi=  60 g_i   ls=1.3000 li=1.7066 theta_1D= 57.434 2D=( 57.434, 60.000) ok
+BENCH08 24 roots: PASS

@@ -1,0 +1,11 @@
+1. optimum xi_p, xi_s, xi_i: [2.838 2.838 2.838]  dk L / pi = -1.036  |Phi|^2 / (L k_s k_i / k_p) = 0.6797
+2. xi = 0.1: eta = 0.7500
+2. xi = 1.0: eta = 0.7500
+2. xi = 2.84: eta = 0.7500
+3. collected = 1: max |G_closed / G_quadrature - 1| = 5.0e-13
+3. collected = 2: max |G_closed / G_quadrature - 1| = 5.3e-08
+3b. elliptical, collected = 1: max |G_closed / G_quadrature - 1| = 5.3e-13
+3b. elliptical, collected = 2: max |G_closed / G_quadrature - 1| = 1.2e-09
+3b. elliptical: max |O_closed / O_quadrature - 1| = 5.0e-14; mode power: 1.000000
+4. common walk-off: max relative change of the singles 1.8e-15
+5. CTA xy, 5-mm waists: purity 0.94924  Table 3 P_6sig: 0.94921  (pump transform-limited at the crystal centre: 0.95258 )
