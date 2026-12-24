@@ -6,8 +6,13 @@ an atlas of spectrally pure photon-pair sources" (submitted to Optics & Laser Te
 `t1cat` is the numerical model of the paper. It computes collinear phase matching (PM) and group-velocity matching (GVM) in biaxial crystals for an arbitrary
 propagation direction (θ, φ), the effective nonlinearity from the displacement vectors, the walk-off, and the Schmidt
 purity of the joint spectral amplitude; for two sources also the pair rate, heralding efficiency and purity with focused beams and
-collection into single-mode fibre (`focused/`). It is self-contained and does not import `bibojsa` (the code of the related
-BiBO paper, Opt. Express 34(26), 50621–50636 (2026), [doi:10.1364/OE.622047](https://doi.org/10.1364/OE.622047)), against which it is validated.
+collection into single-mode fibre (`focused/`). The Python package is called `t1cat`; the repository is `biaxial-gvm-atlas`. It is self-contained and does not import `bibojsa` (the code of the related
+BiBO paper, Opt. Express 34(26), 50621–50636 (2026), [doi:10.1364/OE.622047](https://doi.org/10.1364/OE.622047)), against which its BiBO results are checked.
+
+Abbreviations: EPM, extended phase matching (symmetric GVM, k_p′ = (k_s′ + k_i′)/2); SHG, second-harmonic generation;
+NCPM, noncritical phase matching; k′ = dk/dω, k″ = d²k/dω²; P_6σ and P_12σ, purity in a frequency window of ±6σ_p and
+±12σ_p, where σ_p = Δω_p/(2√ln 2) and Δω_p is the intensity FWHM of the pump; P_∞, the extrapolation to an infinite window; P_T90, purity with a
+filter that transmits 90 % of the pairs.
 
 ## Contents
 
@@ -34,9 +39,13 @@ Crystals in the paper: KTP, RTP, KTA, RTA, CTA, LBO, BiBO, YCOB (8 main and 6 al
 `PAPER_MAIN` and `PAPER_ALT`); the Cheng 1994 sets are used only for the robustness table. `KTA (Kato 1994)`
 and `KTA (Feve 2000)` (a duplicate of the main KTA set) serve only the benchmarks (`NOT_IN_PAPER`).
 
-Rule followed throughout: each Sellmeier set is used only inside the wavelength range stated in its source. The only
-exception is the YCOB benchmark against Jin et al. 2020 (two points need the Umemura 2001 set beyond 1.91 µm, as in
-that paper); it is labelled "EXTRAPOLATED" in `check_table2.py`.
+In the atlas each Sellmeier set is used only inside the wavelength range given for it in `t1cat/materials.py` (the sources of
+the LBO and YCOB main sets do not state a range explicitly). Outside the atlas, three calculations extrapolate on purpose:
+
+- the robustness tables use the Cheng 1994 sets, measured to 1.5 µm, beyond that limit (`robust_edges.py`, `robust_cband.py`);
+- the robustness table uses n_z of the alternative RTP set (Guillien 2003), fitted from 0.94 µm, at the shorter pump wavelengths;
+- the YCOB benchmark against Jin et al. 2020 uses the Umemura 2001 set beyond 1.91 µm for two points, as in that paper
+  (labelled "EXTRAPOLATED" in `check_table2.py`; also `bench06`).
 
 ## Installation
 
@@ -45,15 +54,41 @@ Download the archived release from Zenodo, or clone the repository:
     git clone https://github.com/SashoG/biaxial-gvm-atlas.git
     cd biaxial-gvm-atlas
 
-Then install the packages:
+Install the packages with one of the two commands:
 
     python -m pip install -r requirements.txt          # minimum versions
-    python -m pip install -r requirements-lock.txt     # the exact versions used for the paper
+    python -m pip install -r requirements-lock.txt     # or the exact versions used for the paper
+
+Unpack the raw atlas, from the top folder of the repository:
+
+    python -m zipfile -e results/atlas/atlas_raw_csv.zip results/atlas
+
+Without this step `bench11` checks only 11 of its 107 points, and `band_edges`, `band_maximum`, `analyze_atlas` and
+`deff_E_vs_D` do not work; the last two also overwrite published tables with empty ones. A complete run of `run_all.py` computes the raw atlas itself.
 
 Tested with Python 3.13, numpy 2.5.3, scipy 1.18.1, pandas 3.0.5, matplotlib 3.11.2. The full sequence
 `run_all.py` was run from an empty `results/` folder on Linux with these versions; the published results are its output. The scripts locate
 their files relative to their own folder, so they can be started from any working directory. Every script that uses
 worker processes has a `__main__` guard (needed for the spawn start method of Windows and macOS).
+
+## Example
+
+The off-plane CTA source of Table 3, a 1.607-µm signal and a 1.547-µm idler, run from the top folder:
+
+```python
+from t1cat.materials import REGISTRY
+from t1cat.gvm import INTERACTIONS
+from t1cat.atlas import solve_pair, direction_vectors
+from t1cat.jsa import narrow_arm_pixel, purity_point
+
+cta, modes = REGISTRY["CTA"], INTERACTIONS["II_fsf"]          # type II: fast pump, slow signal, fast idler
+p = solve_pair(cta, 1.6071, 1.5471, modes, conds=["g_s"])[0]  # directions with phase matching and k_p' = k_s'
+print(p["theta"], p["phi"], p["lp"], p["deff"], p["rho_max"])  # 80.89 deg, 21.26 deg, 0.7883 um, 3.19 pm/V, 11.2 mrad
+
+s = direction_vectors(p["theta"], p["phi"]).ravel()
+r = purity_point(cta, s, modes, p["lp"], p["ls"], p["li"], L_mm=10, fwhm_nm=10.1, pixel=narrow_arm_pixel(10, p["D_pi"]))
+print(r["P_6sig"], r["P_T90"])                                # 0.949, 0.988
+```
 
 ## Pipeline
 
@@ -92,8 +127,8 @@ The names `table5_cband.py`, `table5_points.csv` and `check_table2.py` keep an e
 `focused/focus_front_*.csv` are the brightest scan points at or above each heralding efficiency, and
 `focused/focus_design_points.csv` the ones from which `optimize.py` starts. The `*_log.csv` files list every run of the optimizer.
 
-The raw atlas is distributed as `results/atlas/atlas_raw_csv.zip`. `make_figures.py` unpacks it by itself; for any other
-step run without `run_atlas`, unpack it into `results/atlas` first.
+The raw atlas is distributed as `results/atlas/atlas_raw_csv.zip` and must be unpacked before single steps are run (see Installation);
+only `make_figures.py` unpacks it by itself.
 
 A new run reproduces the tables of the paper to the digits given there. The raw atlas may differ by one or two rows
 in a few of the 42 files between platforms, because a point at the limit of a band may or may not converge.
@@ -109,7 +144,7 @@ units follow one convention throughout (wavelengths in µm, angles in degrees, k
 ## Benchmarks
 
     python run_all_benchmarks.py         # PASS/FAIL benchmarks; non-zero exit code on failure
-    python run_all_benchmarks.py --all   # also the informative ones
+    python run_all_benchmarks.py --all   # also the informative ones and the tests of the focused-beam model
     python -m pytest benchmarks/check_table2.py
     python focused/benchmarks.py         # tests of the focused-beam model (Sec. S8)
 
@@ -141,13 +176,14 @@ Reference data of the benchmarks (full citations in the docstring of each script
   *Jpn. J. Appl. Phys.* 42, 6420 (2003); Umemura et al., *Jpn. J. Appl. Phys.* 40, 596 (2001); Liu et al.,
   *Opt. Express* 25, 11867 (2017); Petrov et al., *Laser Photon. Rev.* 4, 53 (2010), Tables 4–5; Laudenbach et al.,
   *Phys. Rev. Applied* 8, 024035 (2017); König & Wong, *APL* 84, 1644 (2004); Pack et al., *JOSA B* 22, 417 (2005).
+- **Focused beams** (`focused/benchmarks.py`): Bennink, *Phys. Rev. A* 81, 053805 (2010).
 - **Frame rotation** (`bench07`, `bench10`): Petrov et al. (2010); Traum et al., *Opt. Mater. Express* 4, 57 (2014).
 
 ## Citation and licence
 
-Please cite the paper and, for the code and data, the Zenodo record of the release used (see `CITATION.cff`). Zenodo assigns the DOI when a
-release is published; the current DOI is given in the README of the repository, https://github.com/SashoG/biaxial-gvm-atlas. Code: MIT (`LICENSE`). Data in `results/`:
+Please cite the paper and, for the code and data, the Zenodo record of the release used (see `CITATION.cff`). The DOI of
+each release is given on its Zenodo record. Code: MIT (`LICENSE`). Data in `results/`:
 CC BY 4.0 (`LICENSE-DATA`).
 
-The code was written with the assistance of an AI tool (Claude, Anthropic); every module was validated against the
-published results listed above before use.
+The code was written with the assistance of an AI tool (Claude, Anthropic). The results were checked with the
+benchmarks listed above.
